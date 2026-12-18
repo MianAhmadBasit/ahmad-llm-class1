@@ -1,0 +1,19 @@
+[project]
+name = "ahmad-llm-class1"
+version = "0.1.0"
+description = "Pydantic & FastAPI basics class by Ahmad Basit - https://ahmadbasit.com"
+readme = "README.md"
+authors = [
+    { name = "ahmadbasit", email = "ahmadbasitofficial@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.168.3",
+]
+
+[project.scripts]
+ahmad-llm-class1 = "ahmad_llm_class1:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
